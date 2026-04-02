@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "title": "Formula 1 Azərbaycan Könüllülük Proqramı",
+    "excerpt": "Formula 1 Azərbaycan Qran Prisi üçün könüllü qeydiyyatı başladı.",
+    "description": "Bakı Şəhər Halqası Əməliyyat Şirkəti (BŞH) 2026-cı il Formula 1 Azərbaycan Qran Prisi üçün könüllü qeydiyyatına başlayır.\n\nKönüllülər müxtəlif departamentlərdə təcrübə qazanmaq və beynəlxalq tədbirin bir hissəsi olmaq şansı əldə edəcəklər. Müraciət etmək üçün 16 yaşınızın tamam olması mütləqdir.",
+    "date": "2026-04-01T10:00:00Z",
+    "views": 1542,
+    "registrationLink": "https://bakucitycircuit.com",
+    "thumbnail": "https://via.placeholder.com/600x400"
+  },
+  {
+    "id": "2",
+    "title": "Gənclər Təşkilatı Üzv Qəbulu",
+    "excerpt": "Aktiv gənc axtarışındayıq! Bizə qoşul və gələcəyini qur.",
+    "description": "Ən böyük gənclər platformalarından biri olan təşkilatımız yeni üzvlərin qəbulunu elan edir.\n\nBizimlə komanda işi, layihələrin idarə edilməsi və liderlik bacarıqlarını inkişaf etdirə bilərsən.",
+    "date": "2026-04-02T08:00:00Z",
+    "views": 890,
+    "registrationLink": "https://example.com/apply",
+    "thumbnail": "https://via.placeholder.com/600x400"
+  }
+]
